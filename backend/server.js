@@ -10,6 +10,7 @@ const workerRoutes      = require('./routes/worker');
 const usersRoutes       = require('./routes/users');
 const bookingsRoutes    = require('./routes/bookings');
 const announcementsRoutes = require('./routes/announcements');
+const subscriptionRoutes = require('./routes/subscription');
 
 const { getUserProfile, getAllClients, getAllProviders, getDashboardStats, registerClient, registerProvider } = require('./controllers/AuthController');
 
@@ -32,7 +33,7 @@ app.use('/api/worker',        workerRoutes);
 app.use('/api/admin/users',   usersRoutes);
 app.use('/api/bookings',      bookingsRoutes);
 app.use('/api/announcements', announcementsRoutes);
-
+app.use('/api/subscriptions', subscriptionRoutes);
 // ==================== ADMIN STANDALONE ROUTES ====================
 app.get('/api/auth/user/:userId',           getUserProfile);
 app.post('/api/auth/register/client',       registerClient);

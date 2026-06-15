@@ -37,6 +37,8 @@ import UserManagement from './pages/Admin/UserManagement';
 import AdminAnnouncements from './pages/Admin/AdminAnnouncements';
 import SPDashboard from './pages/Provider/SPDashboard';
 
+// Subscription Management Page
+import ManageSubscription from './pages/ManageSubscription';
 
 function App() {
   return (
@@ -78,6 +80,9 @@ function App() {
         
         {/* Provider Routes */}
         <Route path="/auth/sp-dashboard" element={<SPDashboard />} />
+        
+        {/* Subscription Route - Add this line */}
+        <Route path="/subscription" element={<ManageSubscription />} />
         
         {/* Admin Routes */}
         <Route path="/admin/system" element={<SystemAdminDashboard />} />

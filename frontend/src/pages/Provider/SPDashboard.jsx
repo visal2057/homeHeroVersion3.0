@@ -29,6 +29,13 @@ const SPDashboard = () => {
             <span className="material-symbols-outlined">task_alt</span>
             <span className="font-label-bold text-label-bold">Completed jobs</span>
           </a>
+          <Link 
+  to="/subscription" 
+  className="flex items-center gap-3 px-4 py-3 text-slate-500 hover:bg-emerald-50 hover:text-emerald-700 rounded-lg transition-colors"
+>
+  <span className="material-symbols-outlined">card_membership</span>
+  <span className="font-label-bold text-label-bold">Manage Subscriptions</span>
+</Link>
         </nav>
       </aside>
 
@@ -55,6 +62,7 @@ const SPDashboard = () => {
               <span className="font-label-bold text-label-bold text-slate-700">Suresh Fonseka</span>
               <img alt="User avatar" className="w-8 h-8 rounded-full border border-slate-200" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj7t4yLGpVLWAuuBQV0_WTuEw_r5LDZxxescQ6tI-Tu4uf7PLAZhgwqt_PPDV0kRjSpaK6TzzwzEETsOQyx0nKNL4Dir14haPbtiIFne1Y6I5E5uNoHnG0PiMiI20kEAS4JlCuqg9Ewnc_x36szGDjJ74EZhA6veTJbCJeUdJVlP35H9vBouQB5dc9MWxY520xJgm1h3wfqgA6q87VsdbmBpHJOR6rmGGIPKPh1tE8OLSW_ePvTzQcTcUaZ9l8DJXruWJGJwQsMW0" />
             </div>
+            
           </div>
         </header>
 
